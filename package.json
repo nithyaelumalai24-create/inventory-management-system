@@ -1,0 +1,27 @@
+{
+  "name": "motobond-inventory",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Motobond Industries website and roll-level tape inventory system (MERN)",
+  "engines": { "node": ">=20.12" },
+  "scripts": {
+    "build": "node client/build.mjs",
+    "start": "node server/index.js",
+    "dev": "node --watch server/index.js",
+    "watch": "node client/build.mjs --watch",
+    "seed": "node server/seed/seed.js",
+    "export-sample": "node server/seed/export.js",
+    "test": "node --test tests/*.test.js"
+  },
+  "dependencies": {
+    "compression": "^1.7.4",
+    "express": "^4.21.0",
+    "mongoose": "^8.8.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  }
+}

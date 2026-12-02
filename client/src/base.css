@@ -1,0 +1,30 @@
+/* Palette taken from the workshop photo: near-black green and the light green of masking tape. */
+:root{
+  --ink:#04130d;--navy:#0c2e1f;--navy-2:#14452f;
+  --tape:#6edc6e;--tape-soft:#b9f2b9;--masking:#cdeedb;
+  --electric:#0d7f3f;--cyan:#34e08a;
+  --steel:#4f6358;--line:#d9e6dd;--mist:#f1f7f3;--white:#fff;
+  --blue:#0d7f3f;--good:#136f42;--warn:#8a5300;--bad:#b42318;
+  --display:"Barlow Semi Condensed","Arial Narrow","Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  --body:"Barlow","Avenir Next","Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;font:17px/1.55 var(--body);color:var(--ink);background:var(--white)}
+h1,h2,h3{font-family:var(--display);line-height:1.1;letter-spacing:-.01em;margin:0 0 .6em;text-wrap:balance}
+h2{font-size:1.5rem}h3{font-size:1.15rem}
+a{color:var(--blue)}
+:focus-visible{outline:3px solid var(--electric);outline-offset:2px}
+.site-header :focus-visible,.hero :focus-visible,.page-hero :focus-visible,.dark :focus-visible,.site-footer :focus-visible,.sidebar :focus-visible{outline-color:var(--tape)}
+.button{display:inline-block;border:2px solid var(--electric);background:var(--electric);color:var(--white);font-weight:600;font-size:.95rem;line-height:1.2;font-family:inherit;padding:.7rem 1.3rem;border-radius:10px;text-decoration:none;cursor:pointer}
+.button:hover:not(:disabled){background:#0a6a34;border-color:#0a6a34}
+.button.secondary{background:transparent;color:var(--ink);border-color:var(--ink)}
+.button.secondary:hover:not(:disabled){background:var(--ink);color:var(--white);border-color:var(--ink)}
+.button:disabled{opacity:.45;cursor:default}
+.actions{display:flex;flex-wrap:wrap;gap:.75rem;align-items:center}
+label{display:flex;flex-direction:column;gap:.3rem;font-size:.9rem;font-weight:600;min-width:0}
+input,select,textarea{font:inherit;font-weight:400;color:inherit;background:var(--white);border:1px solid #a7bdb0;border-radius:8px;padding:.55rem .7rem;width:100%;min-height:2.75rem}
+.form{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:1rem;align-items:end}
+.wide{grid-column:1/-1}
+/* Back button, shared by the website and the portals. */
+.back{display:inline-flex;align-items:center;gap:.45rem;font:600 .95rem/1 var(--body);color:inherit;text-decoration:none;border:1.5px solid currentColor;border-radius:999px;padding:.5rem 1rem .5rem .8rem;background:transparent;cursor:pointer}
+.back svg{width:16px;height:16px;flex:none}
